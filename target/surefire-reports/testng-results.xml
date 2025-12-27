@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-27T16:20:51 IST" name="Surefire suite" finished-at="2025-12-27T16:21:04 IST" duration-ms="12627">
+    <groups>
+    </groups>
+    <test started-at="2025-12-27T16:20:51 IST" name="Surefire test" finished-at="2025-12-27T16:21:04 IST" duration-ms="12627">
+      <class name="com.ScreenShot.TestScreenShot">
+        <test-method signature="ScreenShot()[pri:0, instance:com.ScreenShot.TestScreenShot@7c1e2a2d]" started-at="2025-12-27T16:20:52 IST" name="ScreenShot" finished-at="2025-12-27T16:21:04 IST" duration-ms="12429" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- ScreenShot -->
+      </class> <!-- com.ScreenShot.TestScreenShot -->
+    </test> <!-- Surefire test -->
+  </suite> <!-- Surefire suite -->
+</testng-results>
